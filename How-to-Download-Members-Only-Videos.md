@@ -10,9 +10,10 @@
 * You should now have two text files in your downloads folder. 
  
 #### 3. Run JavaYTD
+* Bypass Windows Smartscreen if necessary (If you need help, use this guide: [Bypassing Windows Smartscreen](https://www.pcworld.com/article/3197443/how-to-get-past-windows-defender-smartscreen-in-windows-10.html))
 * After the program has initialized, the first thing you must do is enable cookies by ticking the checkbox. 
 * The files you created in Step 2 will now be incorporated automatically, but once a cookie file has been generated, they will not be needed. 
-* Lastly, follow the instructions shown within the program for downloading videos. 
+* Lastly, follow the instructions shown within the program for downloading media. 
 
 **Important Note:**
 The generated cookies file will be valid for some time but may expire at some point. The program will then report that it cannot parse or download members-only videos. Simply re-export the cookies and regenerate the cookies file within JavaYTD.
