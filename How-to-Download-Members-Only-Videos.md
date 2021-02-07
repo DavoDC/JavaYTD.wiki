@@ -1,10 +1,10 @@
 #### 1. Download requirements
 * The [Java Runtime Environment](https://www.java.com/download/ie_manual.jsp), needed for JavaYTD (You probably have it already).
-* The [latest release of JavaYTD](https://github.com/DavoDC/JavaYTD/releases), a custom YouTube downloader program written in Java.
+* The [latest release of JavaYTD](https://github.com/DavoDC/JavaYTD/releases), a custom YouTube downloader program written in Java (Download the .exe and choose to keep).
 * The [Getcookies.txt browser extension](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid), or equivalent,
 
 #### 2. Export credentials as cookies
-* Pin the Getcookies.txt extension to make the tasks below easier (If you are unsure of how to do that, use this guide: [How to Pin Extensions](https://www.groovypost.com/howto/pin-extensions-on-the-chrome-toolbar/))
+* Pin the Getcookies.txt extension to make the tasks below easier (If you are unsure of how to do that, use this guide: [How to Pin Extensions](https://www.groovypost.com/howto/pin-extensions-on-the-chrome-toolbar/)).
 * Go to [www.youtube.com](https://www.youtube.com/) and sign in with your member account. After signing in, press the pinned cookie, then click export.
 * Do the same with [myaccount.google.com](https://myaccount.google.com/). Sign in with your member account and export the site's cookies. 
 * You should now have two text files in your downloads folder. 
