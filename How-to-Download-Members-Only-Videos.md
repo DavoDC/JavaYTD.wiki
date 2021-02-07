@@ -1,5 +1,5 @@
 #### 1. Download requirements
-* [Java](https://www.java.com/download/ie_manual.jsp), needed for JavaYTD.
+* The [Java Runtime Environment](https://www.java.com/download/ie_manual.jsp), needed for JavaYTD (You probably have it already).
 * The [latest release of JavaYTD](https://github.com/DavoDC/JavaYTD/releases), a custom YouTube downloader program written in Java.
 * The [Getcookies.txt browser extension](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid), or equivalent,
 
