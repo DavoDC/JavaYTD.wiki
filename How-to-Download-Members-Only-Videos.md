@@ -1,4 +1,4 @@
-Note: It is recommended you open links in a new tab while using this guide. 
+**Note:** It is recommended you open links in a new tab while using this guide. 
 #### 1. Download requirements
 * The [Java Runtime Environment](https://www.java.com/download/ie_manual.jsp), needed for JavaYTD (You probably have it already).
 * The [latest release of JavaYTD](https://github.com/DavoDC/JavaYTD/releases), a custom YouTube downloader program written in Java.
