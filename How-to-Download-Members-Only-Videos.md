@@ -2,7 +2,7 @@
 #### 1. Download requirements
 * The [Java Runtime Environment](https://www.java.com/download/ie_manual.jsp), needed for JavaYTD (You probably have it already).
 * The [latest release of JavaYTD](https://github.com/DavoDC/JavaYTD/releases), a custom YouTube downloader program written in Java.
-* The [Getcookies.txt browser extension](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid), or equivalent,
+* The [Getcookies.txt browser extension](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid), or equivalent.
 
 #### 2. Export credentials as cookies
 * Pin the Getcookies.txt extension to make the tasks below easier (If you are unsure of how to do that, use this guide: [How to Pin Extensions](https://www.groovypost.com/howto/pin-extensions-on-the-chrome-toolbar/)).
