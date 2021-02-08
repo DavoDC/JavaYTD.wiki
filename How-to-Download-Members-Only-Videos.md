@@ -6,6 +6,7 @@
 
 ### 2. Export credentials as cookies
 * Pin the Getcookies.txt extension to make the tasks below easier (If you are unsure of how to do that, use this guide: [How to Pin Extensions](https://www.groovypost.com/howto/pin-extensions-on-the-chrome-toolbar/)).
+* Open a normal Google Chrome tab (For some reason, using Incognito prevents the method from working)
 * Go to [www.youtube.com](https://www.youtube.com/) and sign in with your member account. After signing in, press the pinned cookie, then click export.
 * Do the same with [myaccount.google.com](https://myaccount.google.com/). Sign in with your member account and export the site's cookies. 
 * You should now have two text files in your Downloads folder. 
