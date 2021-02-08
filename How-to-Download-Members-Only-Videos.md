@@ -12,7 +12,8 @@
  
 ### 3. Run JavaYTD
 * Bypass Windows Smartscreen if necessary (If you need help, use this guide: [Bypassing Windows Smartscreen](https://www.pcworld.com/article/3197443/how-to-get-past-windows-defender-smartscreen-in-windows-10.html)).
-* After the program has initialized, the first thing you must do is enable cookies by ticking the checkbox. 
+* Wait for the program to initialize. The second time the program is run, initialization will be a lot faster. 
+* The first thing you must do when the program is ready is enable cookies by ticking the checkbox. 
 * The files you created in Step 2 will now be incorporated automatically, but once a cookie file has been generated, they will not be needed (the text files in the Downloads folder).
 * Lastly, follow the instructions shown within the program for downloading media. 
 
